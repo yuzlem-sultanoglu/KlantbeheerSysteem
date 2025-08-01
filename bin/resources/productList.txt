@@ -1,0 +1,50 @@
+1,Laptop,999.99,10
+2,Toetsenbord,29.99,25
+3,Muismat,9.99,100
+4,Monitor,199.99,15
+5,USB-Kabel,4.49,200
+6,Gaming Muis,49.99,60
+7,Webcam,89.99,30
+8,Headset,69.99,40
+9,SSD 1TB,129.99,25
+10,Harde Schijf 2TB,99.99,35
+11,Powerbank,39.99,50
+12,HDMI-Kabel,12.99,80
+13,Laptop Tas,45.00,20
+14,Bluetooth Speaker,55.00,35
+15,Smartphone Houder,9.99,120
+16,Tablet,299.99,18
+17,Smartwatch,149.99,22
+18,Printer,89.99,10
+19,Inktpatroon,24.99,70
+20,Muismat Gaming,19.99,90
+21,Wi-Fi Router,59.99,25
+22,USB Hub,14.99,60
+23,Externe SSD 512GB,89.99,30
+24,Microfoon,79.99,15
+25,Luidsprekerset,39.99,28
+26,Webcam Cover,2.99,300
+27,HDMI Splitter,15.99,40
+28,Ergonomische Muis,29.99,33
+29,Mechanisch Toetsenbord,99.99,18
+30,Oplader Universeel,19.99,75
+31,Smartphone Kabel,8.99,200
+32,Laptop Koeler,24.99,45
+33,USB Stick 64GB,9.49,90
+34,USB Stick 128GB,14.49,80
+35,Webcam 4K,119.99,10
+36,Beeldscherm 27 inch,229.99,12
+37,Beeldscherm 24 inch,179.99,20
+38,Smartphone,499.99,8
+39,Tablethoes,15.99,60
+40,Laptop Standaard,29.99,40
+41,Monitorarm,49.99,25
+42,Headset Draadloos,89.99,15
+43,Wi-Fi Repeater,24.99,50
+44,Toetsenbord Draadloos,39.99,30
+45,Gaming Headset,79.99,20
+46,Bluetooth Oortjes,59.99,25
+47,USB Ventilator,6.99,100
+48,Laptop Screen Protector,12.99,55
+49,HDMI naar VGA Adapter,7.99,45
+50,Smart Home Steckdoos,19.99,60
